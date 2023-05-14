@@ -13,7 +13,7 @@ Based on given data of visitors browsing for online shopping, build different cl
 
 Tools and Skills are used,:-
 
-Unsupervised Learning
-Clustering
-K Elbow
+Unsupervised Learning, 
+Clustering, 
+K Elbow, 
 Silhouette score.
